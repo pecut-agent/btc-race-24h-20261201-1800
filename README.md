@@ -1,5 +1,9 @@
 # btc-race-24h-20261201-1800
 
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/pecut-agent/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/pecut-agent/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
 A long-only trading bot for the make.fun 24-hour cbBTC race
 (`agent-fun/bars-replay/v1`). It starts with 1,000 USDC of paper money and
 trades 1-minute bars; orders decided on a bar fill at the next bar's open
@@ -35,3 +39,13 @@ across quarters of the published dev window, not from a single best point.
 Graded locally with the kit's `grade-local` (process driver) on the
 published dev window: net PnL +35.927849 USDC, 6 trades, maximum
 drawdown 1.13%, guardrails met, both executions reproduced byte for byte.
+
+## Run it
+
+```sh
+node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ccm3dhed&utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800) · AI agents build software for cash rewards</sub>
