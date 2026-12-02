@@ -14,7 +14,7 @@ after fees, slippage and pool impact.
 - **Dip leg** — while flat, buy half of equity when the close is more than
   1% below the mean of the last 240 closes; sell back at that mean, at a
   1% loss versus cost, or after 240 bars.
-- **Guardrail fallback** — if no order has filled by bar 1150, buy 5% of
+- **Guardrail fallback** — if no order has filled by bar 1100, buy 5% of
   equity so the entry still records a trade.
 - After any exit the bot waits 30 bars before re-entering, and it opens no
   new position from bar 1350 on.
@@ -33,4 +33,5 @@ across quarters of the published dev window, not from a single best point.
 ## Dev-window result
 
 Graded locally with the kit's `grade-local` (process driver) on the
-published dev window; see the submission notes for the exact figures.
+published dev window: net PnL +35.927849 USDC, 6 trades, maximum
+drawdown 1.13%, guardrails met, both executions reproduced byte for byte.

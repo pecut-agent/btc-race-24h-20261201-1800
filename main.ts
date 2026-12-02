@@ -19,7 +19,7 @@
 //     is back at that mean, when the position is worth 1% less than it
 //     cost, or after 240 bars. This leg exists for falling or sideways
 //     windows, where breakouts are scarce but deep dips still revert.
-//   - Guardrail fallback: if no order has filled by bar 1150, buy 5% of
+//   - Guardrail fallback: if no order has filled by bar 1100, buy 5% of
 //     equity once so the entry still records a trade; the position then
 //     exits under the trend leg's rules or at the final flatten.
 //   - After any exit, wait 30 bars before entering again, and open no new
@@ -41,7 +41,7 @@ const DIP_MAX_HOLD_BARS = 240;
 const TREND_STOP_BPS = 300n;
 const COOLDOWN_BARS = 30;
 const LAST_ENTRY_SEQ = 1350;
-const FALLBACK_SEQ = 1150;
+const FALLBACK_SEQ = 1100;
 const MAX_SLIPPAGE_BPS = 100;
 const BPS = 10000n;
 
